@@ -2,7 +2,7 @@ SolidTPCはTPCコードを生成してTPCに読み込ませる機能を持つコ
 ここではSolidTPCで利用可能な構文の説明を行っています。
 <br><br>
 
-<a href="https://bingshan1024.github.io/steam2003_maniacs/" target="_blank"> TPCについてはこちら（Maniac Patch 公式ページ） </a>
+[TPCについてはこちら（Maniac Patch 公式ページ）](https://bingshan1024.github.io/steam2003_maniacs/)
 <br><br><br>
 
 

@@ -1,7 +1,5 @@
+SolidTPCはTPCコードを生成してTPCに読み込ませる機能を持つコンパイラ、及びそのための独自言語です。<br>
 ここではSolidTPCで利用可能な構文の説明を行っています。
-
-<br>
-SolidTPCはTPCコードを生成してTPCに読み込ませる機能を持つコンパイラ、及びそのための独自言語です。
 <br><br>
 
 <a href="https://bingshan1024.github.io/steam2003_maniacs/" target="_blank"> TPCについてはこちら（Maniac Patch 公式ページ） </a>
